@@ -1,1 +1,0 @@
-A homepage listing my projects, experiments, etc, etc..
